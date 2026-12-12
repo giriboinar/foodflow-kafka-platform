@@ -1,0 +1,249 @@
+{
+  "images": [
+    {
+      "dish": "Biryani House (restaurant)",
+      "url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Pizza Palace (restaurant)",
+      "url": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Burger Barn (restaurant)",
+      "url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "South Spice (restaurant)",
+      "url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Paneer Paradise (restaurant)",
+      "url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Dessert Den (restaurant)",
+      "url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Fry Factory (restaurant)",
+      "url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Naan & Curries (restaurant)",
+      "url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Hero banner",
+      "url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Chicken Biryani",
+      "url": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Mutton Biryani",
+      "url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Veg Biryani",
+      "url": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Egg Biryani",
+      "url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Chicken 65",
+      "url": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Margherita Pizza",
+      "url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Pepperoni Pizza",
+      "url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Veggie Supreme Pizza",
+      "url": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Garlic Bread",
+      "url": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Peri Peri Fries",
+      "url": "https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Classic Veg Burger",
+      "url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Crispy Chicken Burger",
+      "url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Double Cheese Burger",
+      "url": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "French Fries",
+      "url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Cold Coffee",
+      "url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Masala Dosa",
+      "url": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Idli Sambar (2 pc)",
+      "url": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Medu Vada",
+      "url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "South Indian Meals",
+      "url": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Filter Coffee",
+      "url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Paneer Butter Masala",
+      "url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Butter Naan",
+      "url": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Dal Makhani",
+      "url": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Chicken Curry",
+      "url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Jeera Rice",
+      "url": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Chocolate Brownie",
+      "url": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Vanilla Ice Cream",
+      "url": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Gulab Jamun (4 pc)",
+      "url": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Strawberry Cake Slice",
+      "url": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Mango Shake",
+      "url": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Masala Fries",
+      "url": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Chicken Wings",
+      "url": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Veg Sandwich",
+      "url": "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Samosa (2 pc)",
+      "url": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Fresh Lime Soda",
+      "url": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Butter Chicken",
+      "url": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Assorted Naan Basket",
+      "url": "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Veg Korma",
+      "url": "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Tandoori Chicken",
+      "url": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    },
+    {
+      "dish": "Mango Lassi",
+      "url": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80",
+      "http_status": 200
+    }
+  ]
+}
