@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FoodFlow Restaurant Partner Portal — Good Food. Fast Delivery.</title>
+<meta name="description" content="FoodFlow restaurant partner portal: manage incoming orders, menu availability and prices, and today's performance.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="portal-head">
+  <div class="container">
+    <p style="color:#fff;font-weight:800;font-size:24px;margin:0">FoodFlow <span style="font-weight:400;font-size:15px;color:#d1d5db">Restaurant Partner Portal</span></p>
+    <p>Good Food. Fast Delivery. &mdash; Manage your restaurant on FoodFlow.</p>
+    <p style="margin-top:10px"><a href="index.html" style="color:#fff">Back to FoodFlow customer app</a> &nbsp;|&nbsp; <a href="delivery.html" style="color:#fff">Delivery portal</a> &nbsp;|&nbsp; <a href="admin.html" style="color:#fff">Admin dashboard</a></p>
+  </div>
+</header>
+
+<main class="container">
+  <p id="rest-toast" class="success-note hidden" role="status"></p>
+  <div id="rest-demo-note" class="offline-note hidden">Backend offline &mdash; showing sample data. Changes are stored locally only and are not sent to a live backend.</div>
+
+  <section id="rest-login" class="form-narrow">
+    <div class="panel">
+      <h1>Restaurant sign in</h1>
+      <p class="muted">Sign in to manage orders and your menu.</p>
+      <form id="rest-login-form">
+        <label>Email<input type="email" name="email" required value="owner@foodflow.demo"></label>
+        <label>Password<input type="password" name="password" required value="demo1234"></label>
+        <p class="small muted">Demo account (demo only): owner@foodflow.demo / demo1234. This demo account is for demonstration only.</p>
+        <button class="btn" type="submit" style="width:100%;margin-top:12px">Sign in</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="rest-dashboard" class="hidden">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:18px">
+      <h1 style="margin:0">Today&rsquo;s dashboard</h1>
+      <button class="btn btn-secondary btn-small" id="rest-logout" type="button">Log out</button>
+    </div>
+    <div class="stat-grid">
+      <div class="stat-card"><div class="num" id="stat-orders">0</div><div class="label">Orders today</div></div>
+      <div class="stat-card"><div class="num" id="stat-revenue">&#8377;0</div><div class="label">Revenue today</div></div>
+      <div class="stat-card"><div class="num" id="stat-rating">4.6</div><div class="label">Average rating</div></div>
+      <div class="stat-card"><div class="num" id="stat-menu">0</div><div class="label">Menu items</div></div>
+    </div>
+    <div class="panel">
+      <h2>Performance at a glance</h2>
+      <div id="stats-bars"></div>
+    </div>
+
+    <div class="panel">
+      <h2>Incoming orders</h2>
+      <p class="muted">Accept an order to start preparing it, or reject it if you cannot fulfil it.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th><th>Actions</th></tr></thead>
+        <tbody id="incoming-body"></tbody>
+      </table></div>
+    </div>
+
+    <div class="panel">
+      <h2>Active orders</h2>
+      <p class="muted">Advance an order from Accepted to Preparing, then to Ready for pickup.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th><th>Actions</th></tr></thead>
+        <tbody id="active-body"></tbody>
+      </table></div>
+    </div>
+
+    <div class="panel">
+      <h2>Menu management</h2>
+      <p class="muted">Toggle availability or edit a price, then save. Unavailable items cannot be ordered by customers.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Photo</th><th>Dish</th><th>Type</th><th>Price (&#8377;)</th><th>Availability</th><th>Actions</th></tr></thead>
+        <tbody id="menu-body"></tbody>
+      </table></div>
+    </div>
+
+    <div class="panel">
+      <h2>Completed orders</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th><th>Placed</th></tr></thead>
+        <tbody id="completed-body"></tbody>
+      </table></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container"><p>FoodFlow &mdash; Good Food. Fast Delivery. Restaurant Partner Portal.</p></div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/store.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/restaurant.js"></script>
+</body>
+</html>
