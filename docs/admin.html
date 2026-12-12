@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FoodFlow Admin Dashboard — Good Food. Fast Delivery.</title>
+<meta name="description" content="FoodFlow admin dashboard: platform overview, order analytics, restaurant, customer and partner management, and event statistics.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="portal-head">
+  <div class="container">
+    <p style="color:#fff;font-weight:800;font-size:24px;margin:0">FoodFlow <span style="font-weight:400;font-size:15px;color:#d1d5db">Admin Dashboard</span></p>
+    <p>Good Food. Fast Delivery. &mdash; Platform overview and operations for FoodFlow.</p>
+    <p style="margin-top:10px"><a href="index.html" style="color:#fff">Back to FoodFlow customer app</a> &nbsp;|&nbsp; <a href="restaurant.html" style="color:#fff">Restaurant portal</a> &nbsp;|&nbsp; <a href="delivery.html" style="color:#fff">Delivery portal</a></p>
+  </div>
+</header>
+
+<main class="container">
+  <div id="admin-demo-note" class="offline-note hidden">Backend offline &mdash; showing sample data. Figures below are samples until the backend is available.</div>
+
+  <div class="stat-grid" style="grid-template-columns:repeat(5,1fr)">
+    <div class="stat-card"><div class="num" id="admin-customers">0</div><div class="label">Customers</div></div>
+    <div class="stat-card"><div class="num" id="admin-restaurants">0</div><div class="label">Restaurants</div></div>
+    <div class="stat-card"><div class="num" id="admin-partners">0</div><div class="label">Delivery partners</div></div>
+    <div class="stat-card"><div class="num" id="admin-orders">0</div><div class="label">Orders</div></div>
+    <div class="stat-card"><div class="num" id="admin-revenue">&#8377;0</div><div class="label">Revenue</div></div>
+  </div>
+  <p><span class="sample-badge hidden" data-admin-sample>Sample data</span></p>
+
+  <div class="grid-2">
+    <div class="panel">
+      <h2>Order-status analytics</h2>
+      <p class="muted">Orders by current status.</p>
+      <div id="status-bars"></div>
+    </div>
+    <div class="panel">
+      <h2>Event statistics &amp; consumer lag</h2>
+      <p class="muted">Total events processed: <strong id="event-total">0</strong></p>
+      <div id="lag-panel"></div>
+      <p class="small muted" id="event-note">Loading event statistics.</p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>Order monitoring</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Order</th><th>Restaurant</th><th>Status</th><th>Total</th></tr></thead>
+      <tbody id="admin-orders-body"></tbody>
+    </table></div>
+  </div>
+
+  <div class="panel">
+    <h2>Restaurants</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Cuisine</th><th>Area</th><th>Rating</th><th>Delivery time</th><th>Cost for two</th></tr></thead>
+      <tbody id="admin-restaurants-body"></tbody>
+    </table></div>
+  </div>
+
+  <div class="grid-2">
+    <div class="panel">
+      <h2>Customers</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Name</th><th>Email</th><th>Orders</th><th>Joined</th></tr></thead>
+        <tbody id="admin-customers-body"></tbody>
+      </table></div>
+    </div>
+    <div class="panel">
+      <h2>Delivery partners</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Name</th><th>Area</th><th>Deliveries</th><th>Rating</th></tr></thead>
+        <tbody id="admin-partners-body"></tbody>
+      </table></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container"><p>FoodFlow &mdash; Good Food. Fast Delivery. Admin Dashboard.</p></div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/store.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
