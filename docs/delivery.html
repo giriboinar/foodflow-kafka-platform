@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FoodFlow Delivery Partner Portal — Good Food. Fast Delivery.</title>
+<meta name="description" content="FoodFlow delivery partner portal: availability, assigned deliveries, simulated location updates, history and earnings.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="portal-head">
+  <div class="container">
+    <p style="color:#fff;font-weight:800;font-size:24px;margin:0">FoodFlow <span style="font-weight:400;font-size:15px;color:#d1d5db">Delivery Partner Portal</span></p>
+    <p>Good Food. Fast Delivery. &mdash; Deliver orders and track your earnings on FoodFlow.</p>
+    <p style="margin-top:10px"><a href="index.html" style="color:#fff">Back to FoodFlow customer app</a> &nbsp;|&nbsp; <a href="restaurant.html" style="color:#fff">Restaurant portal</a> &nbsp;|&nbsp; <a href="admin.html" style="color:#fff">Admin dashboard</a></p>
+  </div>
+</header>
+
+<main class="container">
+  <p id="del-toast" class="success-note hidden" role="status"></p>
+  <div id="del-demo-note" class="offline-note hidden">Backend offline &mdash; showing sample data. Delivery updates are stored locally only and are not sent to a live backend.</div>
+
+  <section id="del-login" class="form-narrow">
+    <div class="panel">
+      <h1>Delivery partner sign in</h1>
+      <p class="muted">Sign in to see your assigned deliveries.</p>
+      <form id="del-login-form">
+        <label>Email<input type="email" name="email" required value="partner@foodflow.demo"></label>
+        <label>Password<input type="password" name="password" required value="demo1234"></label>
+        <p class="small muted">Demo account (demo only): partner@foodflow.demo / demo1234. This demo account is for demonstration only.</p>
+        <button class="btn" type="submit" style="width:100%;margin-top:12px">Sign in</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="del-dashboard" class="hidden">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:18px">
+      <h1 style="margin:0">Your deliveries</h1>
+      <button class="btn btn-secondary btn-small" id="del-logout" type="button">Log out</button>
+    </div>
+
+    <div class="panel">
+      <div class="switch-row">
+        <button class="toggle" id="availability-toggle" type="button" role="switch" aria-checked="true" aria-label="Availability for deliveries"></button>
+        <strong id="availability-label">Available for deliveries</strong>
+        <span class="muted">Turn off when you are taking a break.</span>
+      </div>
+    </div>
+
+    <div class="stat-grid" style="grid-template-columns:repeat(3,1fr)">
+      <div class="stat-card"><div class="num" id="earn-deliveries">0</div><div class="label">Total deliveries</div></div>
+      <div class="stat-card"><div class="num" id="earn-total">&#8377;0</div><div class="label">Total earnings</div></div>
+      <div class="stat-card"><div class="num" id="earn-today">&#8377;0</div><div class="label">Earnings in this list</div></div>
+    </div>
+
+    <div class="panel">
+      <h2>Assigned deliveries</h2>
+      <div id="assigned-list"></div>
+    </div>
+
+    <div class="panel">
+      <h2>Simulated route</h2>
+      <p class="muted">Use &ldquo;Send location update&rdquo; to move along the route. Each update posts your coordinates to the backend when it is online. This is a simulated route, not live GPS.</p>
+      <div class="map-box">
+        <svg viewBox="0 0 600 260" role="img" aria-label="Simulated delivery route map">
+          <rect width="600" height="260" fill="#eef2f7"></rect>
+          <path d="M0 70 H600 M0 170 H600 M110 0 V260 M300 0 V260 M470 0 V260" stroke="#ffffff" stroke-width="22"></path>
+          <path d="M0 70 H600 M0 170 H600 M110 0 V260 M300 0 V260 M470 0 V260" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10 8"></path>
+          <path d="M40 70 H470 V170 H560" fill="none" stroke="#f97316" stroke-width="4" stroke-dasharray="8 6"></path>
+          <circle id="gps-dot" cx="40" cy="70" r="11" fill="#f97316" stroke="#ffffff" stroke-width="3"></circle>
+          <circle cx="40" cy="70" r="8" fill="#1f2937"></circle>
+          <text x="40" y="52" font-size="12" font-weight="700" text-anchor="middle" fill="#1f2937">Restaurant</text>
+          <circle cx="560" cy="170" r="8" fill="#15803d"></circle>
+          <text x="540" y="200" font-size="12" font-weight="700" text-anchor="middle" fill="#15803d">Customer</text>
+        </svg>
+      </div>
+      <p id="gps-label" class="muted" style="margin-top:10px">Restaurant &mdash; Indiranagar (12.9716, 77.6412)</p>
+      <button class="btn" id="gps-update-btn" type="button">Send location update</button>
+    </div>
+
+    <div class="panel">
+      <h2>Delivery history</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Order</th><th>Restaurant</th><th>Total</th><th>Status</th><th>Earnings</th><th>Date</th></tr></thead>
+        <tbody id="history-body"></tbody>
+      </table></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container"><p>FoodFlow &mdash; Good Food. Fast Delivery. Delivery Partner Portal.</p></div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/store.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/delivery.js"></script>
+</body>
+</html>
