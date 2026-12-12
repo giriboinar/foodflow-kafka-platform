@@ -1,0 +1,550 @@
+{
+  "restaurants": [
+    {
+      "name": "Biryani House",
+      "cuisine": "Biryani",
+      "area": "Indiranagar",
+      "rating": 4.6,
+      "delivery_time_min": 35,
+      "cost_for_two": 500,
+      "offer": "20% off up to ₹100",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80",
+      "items": [
+        {
+          "name": "Chicken Biryani",
+          "description": "Fragrant basmati rice layered with marinated chicken, saffron and fried onions. Served with raita.",
+          "price": 249,
+          "veg": false,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0",
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Mutton Biryani",
+          "description": "Slow-cooked mutton layered with aged basmati rice, mint and whole spices. Served with raita.",
+          "price": 329,
+          "veg": false,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0",
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Veg Biryani",
+          "description": "Seasonal vegetables and paneer layered with basmati rice and saffron. Served with raita.",
+          "price": 179,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0"
+          ]
+        },
+        {
+          "name": "Egg Biryani",
+          "description": "Basmati rice layered with masala-coated boiled eggs and fried onions. Served with raita.",
+          "price": 199,
+          "veg": false,
+          "available": false,
+          "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0"
+          ]
+        },
+        {
+          "name": "Chicken 65",
+          "description": "Fiery South Indian style fried chicken tossed with curry leaves and red chillies.",
+          "price": 189,
+          "veg": false,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pizza Palace",
+      "cuisine": "Pizza",
+      "area": "Koramangala",
+      "rating": 4.5,
+      "delivery_time_min": 30,
+      "cost_for_two": 600,
+      "offer": "Buy 1 Get 1 Free on medium pizzas",
+      "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80",
+      "items": [
+        {
+          "name": "Margherita Pizza",
+          "description": "Classic tomato sauce, mozzarella and fresh basil on a hand-tossed base.",
+          "price": 299,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Size +Rs 0",
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Pepperoni Pizza",
+          "description": "Loaded with pepperoni, mozzarella and oregano on a hand-tossed base.",
+          "price": 399,
+          "veg": false,
+          "available": false,
+          "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Size +Rs 0",
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Veggie Supreme Pizza",
+          "description": "Capsicum, onion, mushroom, sweet corn and olives with extra mozzarella.",
+          "price": 349,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Size +Rs 0",
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Garlic Bread",
+          "description": "Oven-baked bread with garlic butter, herbs and a cheese topping.",
+          "price": 129,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Peri Peri Fries",
+          "description": "Crisp fries dusted with peri peri seasoning, served with a dip.",
+          "price": 149,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Burger Barn",
+      "cuisine": "Burgers",
+      "area": "HSR Layout",
+      "rating": 4.4,
+      "delivery_time_min": 25,
+      "cost_for_two": 400,
+      "offer": "Flat ₹50 off above ₹299",
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80",
+      "items": [
+        {
+          "name": "Classic Veg Burger",
+          "description": "Crisp vegetable patty, lettuce, tomato and house sauce in a toasted bun.",
+          "price": 129,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Crispy Chicken Burger",
+          "description": "Crunchy fried chicken fillet with mayo, lettuce and pickles in a toasted bun.",
+          "price": 179,
+          "veg": false,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Double Cheese Burger",
+          "description": "Two patties, double cheese, caramelised onion and smoky sauce.",
+          "price": 219,
+          "veg": false,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "French Fries",
+          "description": "Golden, salted fries served hot with ketchup.",
+          "price": 99,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0"
+          ]
+        },
+        {
+          "name": "Cold Coffee",
+          "description": "Blended coffee with chilled milk and a hint of chocolate.",
+          "price": 149,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Sweetness +Rs 0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South Spice",
+      "cuisine": "South Indian",
+      "area": "BTM Layout",
+      "rating": 4.7,
+      "delivery_time_min": 30,
+      "cost_for_two": 350,
+      "offer": "Free filter coffee on orders above ₹250",
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80",
+      "items": [
+        {
+          "name": "Masala Dosa",
+          "description": "Crisp dosa filled with spiced potato masala. Served with chutney and sambar.",
+          "price": 99,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0"
+          ]
+        },
+        {
+          "name": "Idli Sambar (2 pc)",
+          "description": "Soft steamed rice cakes served with hot sambar and coconut chutney.",
+          "price": 79,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Add extra serving +Rs 40"
+          ]
+        },
+        {
+          "name": "Medu Vada",
+          "description": "Crisp lentil doughnuts served with sambar and chutney.",
+          "price": 69,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Add extra serving +Rs 40"
+          ]
+        },
+        {
+          "name": "South Indian Meals",
+          "description": "Rice, sambar, rasam, poriyal, curd and papad served on a full plate.",
+          "price": 199,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0"
+          ]
+        },
+        {
+          "name": "Filter Coffee",
+          "description": "Strong South Indian filter coffee frothed with hot milk.",
+          "price": 49,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Sweetness +Rs 0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Paneer Paradise",
+      "cuisine": "North Indian",
+      "area": "Whitefield",
+      "rating": 4.3,
+      "delivery_time_min": 40,
+      "cost_for_two": 550,
+      "offer": "15% off on North Indian combos",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80",
+      "items": [
+        {
+          "name": "Paneer Butter Masala",
+          "description": "Soft paneer simmered in a rich tomato-butter gravy with cream and kasuri methi.",
+          "price": 249,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0",
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Butter Naan",
+          "description": "Soft tandoor-baked naan brushed with butter.",
+          "price": 49,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Add extra serving +Rs 40"
+          ]
+        },
+        {
+          "name": "Dal Makhani",
+          "description": "Black lentils simmered overnight with butter and cream.",
+          "price": 199,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0"
+          ]
+        },
+        {
+          "name": "Chicken Curry",
+          "description": "Home-style chicken curry with onion-tomato masala and fresh coriander.",
+          "price": 279,
+          "veg": false,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0",
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Jeera Rice",
+          "description": "Fragrant basmati rice tempered with cumin and ghee.",
+          "price": 149,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Add extra serving +Rs 40"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dessert Den",
+      "cuisine": "Desserts",
+      "area": "Indiranagar",
+      "rating": 4.6,
+      "delivery_time_min": 25,
+      "cost_for_two": 300,
+      "offer": "Dessert of the day at ₹99",
+      "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80",
+      "items": [
+        {
+          "name": "Chocolate Brownie",
+          "description": "Warm fudge brownie served with a chocolate drizzle.",
+          "price": 129,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Add ice cream scoop +Rs 40"
+          ]
+        },
+        {
+          "name": "Vanilla Ice Cream",
+          "description": "Classic creamy vanilla ice cream, two scoops.",
+          "price": 99,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Sweetness +Rs 0"
+          ]
+        },
+        {
+          "name": "Gulab Jamun (4 pc)",
+          "description": "Soft khoya dumplings soaked in warm sugar syrup.",
+          "price": 89,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Add extra serving +Rs 40"
+          ]
+        },
+        {
+          "name": "Strawberry Cake Slice",
+          "description": "Light sponge layered with fresh cream and strawberries.",
+          "price": 149,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Sweetness +Rs 0"
+          ]
+        },
+        {
+          "name": "Mango Shake",
+          "description": "Thick shake blended from ripe mangoes and chilled milk.",
+          "price": 129,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Sweetness +Rs 0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fry Factory",
+      "cuisine": "Snacks",
+      "area": "Koramangala",
+      "rating": 4.1,
+      "delivery_time_min": 25,
+      "cost_for_two": 300,
+      "offer": "Combo: fries + drink at ₹159",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
+      "items": [
+        {
+          "name": "Masala Fries",
+          "description": "Fries tossed in chaat masala, onion and coriander with a tangy dip.",
+          "price": 119,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0"
+          ]
+        },
+        {
+          "name": "Chicken Wings",
+          "description": "Grilled chicken wings glazed with a spicy barbecue sauce.",
+          "price": 229,
+          "veg": false,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0",
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Veg Sandwich",
+          "description": "Triple-layer sandwich with vegetables, cheese and green chutney, grilled.",
+          "price": 109,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Samosa (2 pc)",
+          "description": "Crisp pastry filled with spiced potatoes and peas. Served with chutney.",
+          "price": 59,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Add extra serving +Rs 40"
+          ]
+        },
+        {
+          "name": "Fresh Lime Soda",
+          "description": "Sparkling lime soda with mint, served chilled.",
+          "price": 79,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Sweetness +Rs 0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Naan & Curries",
+      "cuisine": "North Indian",
+      "area": "HSR Layout",
+      "rating": 4.2,
+      "delivery_time_min": 45,
+      "cost_for_two": 450,
+      "offer": "Free naan basket on orders above ₹499",
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+      "items": [
+        {
+          "name": "Butter Chicken",
+          "description": "Char-grilled chicken folded into a creamy tomato gravy. Served with naan.",
+          "price": 299,
+          "veg": false,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0",
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Assorted Naan Basket",
+          "description": "Butter naan, garlic naan and cheese naan, baked fresh in the tandoor.",
+          "price": 129,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Add extra serving +Rs 40"
+          ]
+        },
+        {
+          "name": "Veg Korma",
+          "description": "Mixed vegetables in a mild cashew-based gravy with cream.",
+          "price": 219,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0"
+          ]
+        },
+        {
+          "name": "Tandoori Chicken",
+          "description": "Chicken marinated overnight in yoghurt and spices, roasted in the tandoor.",
+          "price": 349,
+          "veg": false,
+          "available": false,
+          "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Spice level +Rs 0",
+            "Extra cheese +Rs 20"
+          ]
+        },
+        {
+          "name": "Mango Lassi",
+          "description": "Thick yoghurt drink blended with ripe mango pulp.",
+          "price": 99,
+          "veg": true,
+          "available": true,
+          "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=800&q=80",
+          "options": [
+            "Sweetness +Rs 0"
+          ]
+        }
+      ]
+    }
+  ]
+}
