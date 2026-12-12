@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FoodFlow — Good Food. Fast Delivery.</title>
+<meta name="description" content="FoodFlow — Good Food. Fast Delivery. Order biryani, pizza, burgers, South Indian meals, desserts and more in Bengaluru.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="#" data-nav="home"><span class="logo-name">FoodFlow</span><span class="logo-tag">Good Food. Fast Delivery.</span></a>
+    <select id="location-select" class="location-select" aria-label="Delivery location">
+      <option>Indiranagar</option>
+      <option>Koramangala</option>
+      <option>HSR Layout</option>
+      <option>BTM Layout</option>
+      <option>Whitefield</option>
+    </select>
+    <div class="search-box">
+      <span class="search-icon" aria-hidden="true">&#8981;</span>
+      <input id="global-search" type="search" placeholder="Search restaurants and dishes" aria-label="Search restaurants and dishes">
+    </div>
+    <span class="sample-badge hidden" data-sample-badge>Sample data</span>
+    <button class="btn btn-secondary" id="auth-btn" type="button">Sign in</button>
+    <button class="btn cart-btn" id="cart-btn" type="button" aria-label="Open cart">Cart <span class="cart-badge" id="cart-count">0</span></button>
+  </div>
+  <nav class="topbar-inner nav-links" aria-label="Main navigation" style="padding-top:0">
+    <button type="button" data-nav="home" class="active">Home</button>
+    <button type="button" data-nav="restaurants">Restaurants</button>
+    <button type="button" data-nav="orders">My Orders</button>
+    <button type="button" data-nav="tracking">Track Order</button>
+    <button type="button" data-nav="profile">Profile</button>
+  </nav>
+</header>
+
+<main class="container">
+  <div id="demo-note" class="offline-note hidden">Backend offline &mdash; showing sample data. Prices, restaurants and menus are samples until the backend is available.</div>
+  <p id="toast" class="success-note hidden" role="status"></p>
+
+  <!-- HOME -->
+  <section data-section="home">
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Good Food. Fast Delivery.</h1>
+        <p>Order from Bengaluru&rsquo;s favourite kitchens &mdash; biryani, pizza, burgers, South Indian meals and desserts, delivered hot to your door.</p>
+        <div class="hero-cta">
+          <button class="btn" type="button" data-nav="restaurants">Browse restaurants</button>
+          <button class="btn btn-secondary" type="button" data-nav="orders">View my orders</button>
+        </div>
+      </div>
+      <img class="hero-img" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="A spread of freshly prepared dishes">
+    </div>
+
+    <div class="section">
+      <h2>Categories</h2>
+      <div class="chips" role="group" aria-label="Food categories">
+        <button class="chip" type="button" data-category="">All</button>
+        <button class="chip" type="button" data-category="Biryani">Biryani</button>
+        <button class="chip" type="button" data-category="Pizza">Pizza</button>
+        <button class="chip" type="button" data-category="Burgers">Burgers</button>
+        <button class="chip" type="button" data-category="South Indian">South Indian</button>
+        <button class="chip" type="button" data-category="North Indian">North Indian</button>
+        <button class="chip" type="button" data-category="Desserts">Desserts</button>
+        <button class="chip" type="button" data-category="Snacks">Snacks</button>
+        <button class="chip" type="button" data-category="Beverages">Beverages</button>
+      </div>
+      <p class="muted">Beverages appear inside restaurant menus &mdash; try Cold Coffee, Mango Shake, Filter Coffee and Fresh Lime Soda.</p>
+    </div>
+
+    <div class="section">
+      <h2>Offers for you</h2>
+      <div class="offers">
+        <div class="offer-card">
+          <h3>FRESH50</h3>
+          <p>50% off up to &#8377;100 on your first order.</p>
+          <button class="btn btn-secondary btn-small" type="button" data-coupon-copy="FRESH50">Use FRESH50</button>
+        </div>
+        <div class="offer-card alt">
+          <h3>WELCOME100</h3>
+          <p>Flat &#8377;100 off on orders above &#8377;299.</p>
+          <button class="btn btn-secondary btn-small" type="button" data-coupon-copy="WELCOME100">Use WELCOME100</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-head"><h2>Popular restaurants</h2><button class="btn btn-secondary btn-small" type="button" data-nav="restaurants">See all</button></div>
+      <div class="grid-3" id="popular-grid"></div>
+    </div>
+
+    <div class="section">
+      <h2>Recommended dishes</h2>
+      <div class="grid-3" id="recommended-grid"></div>
+    </div>
+  </section>
+
+  <!-- RESTAURANTS -->
+  <section data-section="restaurants" class="hidden">
+    <h1>Restaurants near you</h1>
+    <div class="filters">
+      <label>Cuisine
+        <select id="cuisine-filter"><option value="">All cuisines</option></select>
+      </label>
+      <label><button class="toggle" id="veg-toggle" type="button" role="switch" aria-checked="false" aria-label="Veg only"></button> Veg only</label>
+      <label><input type="checkbox" id="rating-filter" style="width:auto"> Rating 4.0+</label>
+      <label>Sort
+        <select id="sort-select">
+          <option value="rating">Rating</option>
+          <option value="delivery">Delivery time</option>
+          <option value="cost">Cost for two</option>
+        </select>
+      </label>
+    </div>
+    <div id="dish-results"></div>
+    <div class="grid-3" id="restaurant-grid"></div>
+  </section>
+
+  <!-- MENU -->
+  <section data-section="menu" class="hidden">
+    <button class="btn btn-secondary btn-small" type="button" data-nav="restaurants">&larr; Back to restaurants</button>
+    <div id="menu-wrap" style="margin-top:16px"></div>
+  </section>
+
+  <!-- CHECKOUT -->
+  <section data-section="checkout" class="hidden">
+    <h1>Checkout</h1>
+    <div class="grid-2">
+      <div>
+        <h2>Delivery address</h2>
+        <div id="checkout-addresses"></div>
+        <button class="btn btn-secondary btn-small" id="checkout-add-address" type="button">Add / manage addresses</button>
+        <h2 style="margin-top:24px">Payment</h2>
+        <p class="offline-note" style="background:#fff7ed"><strong>Mock payment &mdash; no real money.</strong> This is a demonstration checkout. No payment is taken and no card is charged.</p>
+        <div class="payment-option selected" data-payment="UPI" role="button" tabindex="0"><strong>UPI</strong><span class="muted">Pay with any UPI app (mock)</span></div>
+        <div class="payment-option" data-payment="CARD" role="button" tabindex="0"><strong>Card</strong><span class="muted">Credit / debit card (mock)</span></div>
+        <div class="payment-option" data-payment="COD" role="button" tabindex="0"><strong>Cash on Delivery</strong><span class="muted">Pay when your order arrives</span></div>
+      </div>
+      <div>
+        <div class="panel">
+          <h2>Order summary</h2>
+          <div id="checkout-summary"></div>
+          <div id="checkout-msg" style="margin-top:12px"></div>
+          <button class="btn" id="place-order-btn" type="button" style="width:100%;margin-top:12px">Place Order</button>
+          <p class="small muted">By placing an order you agree to FoodFlow&rsquo;s delivery terms. In demo mode no order is placed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRACKING -->
+  <section data-section="tracking" class="hidden">
+    <h1>Track your order</h1>
+    <div class="filters">
+      <label>Order ID <input id="tracking-order-id" placeholder="e.g. FF1001" style="width:180px"></label>
+      <button class="btn btn-small" id="tracking-lookup" type="button">Track</button>
+    </div>
+    <div id="tracking-wrap"></div>
+  </section>
+
+  <!-- ORDERS -->
+  <section data-section="orders" class="hidden">
+    <h1>My orders</h1>
+    <p class="muted">Cancellation rule: you can cancel only while the order status is PLACED or PAYMENT_CONFIRMED. After that, the restaurant has started preparing your order.</p>
+    <div id="orders-list"></div>
+  </section>
+
+  <!-- PROFILE -->
+  <section data-section="profile" class="hidden">
+    <h1>Profile &amp; addresses</h1>
+    <div id="profile-wrap"></div>
+  </section>
+</main>
+
+<!-- CART DRAWER -->
+<div class="drawer-overlay" id="drawer-overlay"></div>
+<aside class="drawer" id="cart-drawer" aria-label="Shopping cart">
+  <div class="drawer-head">
+    <h2 style="margin:0">Your cart <span class="sample-badge hidden" id="cart-sample-badge">Sample data</span></h2>
+    <button class="btn btn-secondary btn-small" id="cart-close" type="button">Close</button>
+  </div>
+  <div class="drawer-body">
+    <div id="cart-items"></div>
+    <div style="margin-top:18px">
+      <label for="coupon-input" style="font-weight:700;font-size:14px">Coupon code</label>
+      <div style="display:flex;gap:8px;margin-top:6px">
+        <input id="coupon-input" placeholder="FRESH50 or WELCOME100">
+        <button class="btn btn-secondary" id="apply-coupon" type="button" style="width:auto">Apply</button>
+      </div>
+      <p id="coupon-msg" class="small" style="color:var(--green);font-weight:700"></p>
+      <p class="small muted">FRESH50 = 50% off up to &#8377;100. WELCOME100 = flat &#8377;100 off above &#8377;299. Delivery is free above &#8377;499, otherwise &#8377;30. GST is 5%.</p>
+    </div>
+  </div>
+  <div class="drawer-foot">
+    <div id="bill-box"></div>
+    <button class="btn" id="go-checkout" type="button" style="width:100%;margin-top:12px">Proceed to checkout</button>
+  </div>
+</aside>
+
+<!-- AUTH MODAL -->
+<div class="modal-overlay" id="auth-modal" role="dialog" aria-modal="true" aria-label="Sign in or register">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h2 style="margin:0">Welcome to FoodFlow</h2>
+      <button class="btn btn-secondary btn-small" id="auth-close" type="button">Close</button>
+    </div>
+    <p class="muted">Good Food. Fast Delivery.</p>
+    <div class="tabs">
+      <button type="button" data-auth-tab="login" class="active">Log in</button>
+      <button type="button" data-auth-tab="register">Register</button>
+    </div>
+    <div id="auth-msg"></div>
+    <form id="auth-login-form">
+      <label>Email<input type="email" name="email" required placeholder="you@example.in"></label>
+      <label>Password<input type="password" name="password" required placeholder="Your password"></label>
+      <button class="btn" type="submit" style="width:100%;margin-top:16px">Log in</button>
+    </form>
+    <form id="auth-register-form" class="hidden">
+      <label>Full name<input type="text" name="name" required placeholder="Your full name"></label>
+      <label>Email<input type="email" name="email" required placeholder="you@example.in"></label>
+      <label>Password<input type="password" name="password" required minlength="6" placeholder="At least 6 characters"></label>
+      <input type="hidden" name="role" value="customer">
+      <button class="btn" type="submit" style="width:100%;margin-top:16px">Create account</button>
+    </form>
+    <p class="small muted">By continuing you agree to FoodFlow&rsquo;s terms. Your details are sent only to the FoodFlow backend.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <p style="color:#fff;font-weight:800;font-size:20px;margin:0">FoodFlow</p>
+      <p>Good Food. Fast Delivery.</p>
+    </div>
+    <div>
+      <p><strong style="color:#fff">For partners</strong></p>
+      <p><a href="restaurant.html">Restaurant partner portal</a><br><a href="delivery.html">Delivery partner portal</a><br><a href="admin.html">Admin dashboard</a></p>
+    </div>
+    <div>
+      <p><strong style="color:#fff">Delivering in</strong></p>
+      <p>Indiranagar, Koramangala, HSR Layout, BTM Layout, Whitefield &mdash; Bengaluru.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/store.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/customer.js"></script>
+</body>
+</html>
